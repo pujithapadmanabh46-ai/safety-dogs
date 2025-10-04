@@ -1,0 +1,7 @@
+{
+  "name": "Street Paws Safety Net",
+  "description": "An application to report and get AI-powered insights on street dogs in need. Users can upload photos, mark locations, and receive an instant analysis of the dog's potential breed and condition to help rescuers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
